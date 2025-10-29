@@ -230,13 +230,13 @@
       "languageVersion": "3.2"
     },
     {
-      "name": "liberty_icons",
+      "name": "flexicon_flutter",
       "rootUri": "../",
       "packageUri": "lib/",
       "languageVersion": "3.0"
     }
   ],
-  "generated": "2025-10-29T05:44:25.635414Z",
+  "generated": "2025-10-29T07:00:28.202020Z",
   "generator": "pub",
   "generatorVersion": "3.5.4",
   "flutterRoot": "file:///Users/gowthaman/Development/flutter",

@@ -1,0 +1,23 @@
+library flexicon_flutter;
+
+export 'src/liberty_icons.dart';
+export 'src/categories/alerts_feedback_icons.dart';
+export 'src/categories/arrows_icons.dart';
+export 'src/categories/charts_icons.dart';
+export 'src/categories/communication_icons.dart';
+export 'src/categories/development_icons.dart';
+export 'src/categories/editor_icons.dart';
+export 'src/categories/education_icons.dart';
+export 'src/categories/files_icons.dart';
+export 'src/categories/finance_ecommerce_icons.dart';
+export 'src/categories/general_icons.dart';
+export 'src/categories/images_icons.dart';
+export 'src/categories/layout_icons.dart';
+export 'src/categories/legal_icons_icons.dart';
+export 'src/categories/maps_travel_icons.dart';
+export 'src/categories/media_devices_icons.dart';
+export 'src/categories/security_icons.dart';
+export 'src/categories/shapes_icons.dart';
+export 'src/categories/time_icons.dart';
+export 'src/categories/users_icons.dart';
+export 'src/categories/weather_icons.dart';
