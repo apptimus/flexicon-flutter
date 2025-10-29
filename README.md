@@ -42,7 +42,7 @@ Add this to your package's `pubspec.yaml` file:
 dependencies:
   flexicon_flutter:
     git:
-      url: https://github.com/yourusername/liberty_icons.git
+      url: https://github.com/apptimus/flexicon-flutter.git
 ```
 
 Or if you want to use it locally:
@@ -50,7 +50,7 @@ Or if you want to use it locally:
 ```yaml
 dependencies:
   flexicon_flutter:
-    path: ../path/to/liberty_icons
+    path: ../path/to/flexicon_flutter
 ```
 
 Then run:
