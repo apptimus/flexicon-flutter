@@ -10,7 +10,8 @@ dependencies:
   flutter:
     sdk: flutter
   flexicon_flutter:
-    path: ../
+    git:
+      url: https://github.com/apptimus/flexicon-flutter.git
   cupertino_icons: ^1.0.2
 
 dev_dependencies:

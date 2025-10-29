@@ -1,10 +1,10 @@
 name: flexicon_flutter
 description: A comprehensive Flutter icon library featuring beautiful duotone SVG icons organized by categories. Perfect for API integration with 1,000+ icons.
 version: 1.0.0
-homepage: https://github.com/yourusername/liberty_icons
-repository: https://github.com/yourusername/liberty_icons
-issue_tracker: https://github.com/yourusername/liberty_icons/issues
-documentation: https://github.com/yourusername/liberty_icons#readme
+homepage: https://github.com/apptimus/flexicon-flutter
+repository: https://github.com/apptimus/flexicon-flutter
+issue_tracker: https://github.com/apptimus/flexicon-flutter/issues
+documentation: https://github.com/apptimus/flexicon-flutter#readme
 
 environment:
   sdk: '>=3.0.0 <4.0.0'
